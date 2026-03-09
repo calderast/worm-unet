@@ -1,0 +1,26 @@
+{
+  "data_dir": "../data/c_elegans/c_elegans_nuclei",
+  "slice_stride": 2,
+  "min_nuclei": 3,
+  "pad_size": 144,
+  "max_slices": null,
+  "batch_size": 16,
+  "n_epochs": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "class_weights": [
+    1.0,
+    10.0,
+    8.0
+  ],
+  "dice_weight": 0.25,
+  "ce_weight": 0.75,
+  "features": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "checkpoint_dir": "../checkpoints",
+  "seed": 28
+}
