@@ -57,7 +57,7 @@ def instance_to_semantic(mask_slice):
     return target
 
 
-def semantic_to_instances(pred_3class):
+def semantic_to_instance(pred_3class):
     """Convert 3-class labels (0=background, 1=boundary, 2=interior) to instance labels via watershed."""
     interior = (pred_3class == 2)
     foreground = (pred_3class >= 1)  # interior (2) + boundary (1)
