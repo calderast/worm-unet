@@ -3,6 +3,14 @@
 
 ## Data 
 
+We use a C. elegans 3D Nuclei Instance Segmentation Dataset from [https://zenodo.org/records/5942575](https://zenodo.org/records/5942575).
+
+
+The data consists of 28 confocal microscopy volumes of C. elegans at L1 stage with dense nuclei instance
+segmentation masks (~540 nuclei per worm). Originally from Long et al. (2009) *Nature Methods*,
+masks curated by Dagmar Kainmueller (MDC Berlin), train/val/test split from Weigert et al. (2020) StarDist 3D.
+
+
 Run `download_data.py` to get:
 
 ```
@@ -23,7 +31,7 @@ Each image file and its corresponding mask file have the same filename. The volu
 3D tiff stacks with shape (Y, X, Z) = (140, 140, ~1050). The Z axis runs along the
 anterior-posterior body axis of the worm, so the number of Z frames varies based on how long the worm is.
 
-The dataset is already split into train/test/val by Weigert et al. (2020) for StarDist 3D benchmarking:
+The dataset is already split into train/test/val as follows:
 
 | Split | Volumes | Total Z-slices | Nuclei per volume |
 |---|---|---|---|
